@@ -5,11 +5,6 @@ trigger:
       - releases/*
     exclude:
       - uat
-  paths:
-    include:
-      - docs
-    exclude:
-      - docs/README.md
   tags:
     include:
       - v2.*
